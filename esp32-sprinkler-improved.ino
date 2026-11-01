@@ -5,8 +5,8 @@
 
 uint8_t newMAC[] = {0x02, 0x11, 0x22, 0x33, 0x44, 0x55};
 
-const char *ssid = "Netgear24";
-const char *password = "t69177v2h";
+const char *ssid = "ssid";
+const char *password = "password";
 
 WiFiServer server(80);
 
